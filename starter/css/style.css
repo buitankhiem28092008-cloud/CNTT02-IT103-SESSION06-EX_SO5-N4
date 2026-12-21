@@ -1,0 +1,32 @@
+body {
+  color: #1f2421;
+  background-color: #faf7f2;
+  font-family: "Lexend", Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.site-name,
+h1 {
+  font-family: "Literata", Georgia, serif;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+nav a {
+  color: #1f2421;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+th,
+label,
+.price {
+  font-weight: 500;
+}
+
+caption {
+  font-weight: 500;
+  text-align: left;
+}
